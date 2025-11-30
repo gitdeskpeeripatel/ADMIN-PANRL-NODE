@@ -1,0 +1,125 @@
+<%- include('../partials/header') %>
+
+<!-- [ Main Content ] start -->
+<div class="pc-container">
+  <div class="pc-content">
+    <!-- [ breadcrumb ] start -->
+    <div class="page-header">
+      <div class="page-block">
+        <div class="row align-items-center">
+          <div class="col-md-12">
+            <div class="page-header-title">
+              <h5 class="mb-0">Product Data</h5>
+            </div>
+          </div>
+          <div class="col-md-12">
+            <ul class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="../dashboard/index.html">Home</a></li>
+              <li class="breadcrumb-item"><a href="javascript: void(0)">Other</a></li>
+              <li class="breadcrumb-item" aria-current="page">Table Page</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- [ breadcrumb ] end -->
+
+    <!-- [ Main Content ] start -->
+    <div class="row">
+      <!-- [ sample-page ] start -->
+      <div class="col-sm-12">
+        <div class="card">
+          <div class="card-body">
+            <div class="overflow-x-scroll" style="white-space: nowrap;">
+              <table class="table table-hover align-middle mb-0" style="border-spacing: 0 15px;">
+
+                <thead>
+                    <tr>
+                        <th class="px-4 py-3">No.</th>
+                        <th class="px-4 py-3">Product Image</th>
+                        <th class="px-4 py-3">Name and Price</th>
+                        <th class="px-4 py-3">Description</th>
+                        <th class="px-4 py-3">Brand</th>
+                        <th class="px-4 py-3">Manufacturer</th>
+                        <th class="px-4 py-3">Batch Number</th>
+                        <th class="px-4 py-3">Model Number</th>
+                        <th class="px-4 py-3">SKU</th>
+                        <th class="px-4 py-3">In Stocks</th>
+                        <th class="px-4 py-3">Expiry Date</th>
+                        <th class="px-4 py-3">Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                  <% product.forEach((val, index)=>{ 
+                    
+                    const {id,name, images, price, description, stock, manufacturer, batchNumber, modelNumber, sku, brand, expiryDate} = val 
+
+                    const date = new Date(expiryDate)
+                    const formatedDate = date.toLocaleDateString("en-IN", {
+                        day: "2-digit",
+                        month: "short",
+                        year: "numeric"
+                    })
+                  %>
+
+                  <tr class="unread w-100">
+                    <td>
+                      <h6 class="text-muted px-4"><%= index + 1 %></h6>
+                    </td>
+                    <td
+                      ><img
+                        class="rounded-2 mx-auto d-flex img-fluid object-fit-cover"
+                        style="width: 50px; height: 50px;"
+                        src="<%= images %>"
+                        alt="activity-user"
+                    /></td>
+                    <td>
+                      <h6 class="mb-1 px-4"><%= name %></h6>
+                      <p class="m-0 px-4">₹<%= price %></p>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4"><%= description %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4"><%= brand %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4"><%= manufacturer %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4"><%= batchNumber %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4"><%= modelNumber %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4"><%= sku %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4">Total <%= stock %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted px-4"><i class="ti ti-circle-filled text-success f-10 m-r-15"></i><%= formatedDate %></h6>
+                    </td>
+                    <td
+                      ><a href="/deleteProduct/<%= id %>" class="badge me-2 bg-brand-color-2 text-white f-12">Delete</a
+                      ><a href="#!" class="badge me-2 bg-brand-color-1 text-white f-12">Edit</a></td
+                    >
+                  </tr>
+
+                  <% }) %>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- [ sample-page ] end -->
+    </div>
+    <!-- [ Main Content ] end -->
+  </div>
+</div>
+<!-- [ Main Content ] end -->
+
+<%- include('../partials/footer') %>

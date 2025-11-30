@@ -1,0 +1,76 @@
+<%- include('../partials/header') %>
+
+<!-- [ Main Content ] start -->
+<div class="pc-container">
+  <div class="pc-content">
+    <!-- [ breadcrumb ] start -->
+    <div class="page-header">
+      <div class="page-block">
+        <div class="row align-items-center">
+          <div class="col-md-12">
+            <div class="page-header-title">
+              <h5 class="mb-0">Product Data</h5>
+            </div>
+          </div>
+          <div class="col-md-12">
+            <ul class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="../dashboard/index.html">Home</a></li>
+              <li class="breadcrumb-item"><a href="javascript: void(0)">Other</a></li>
+              <li class="breadcrumb-item" aria-current="page">Table Page</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- [ breadcrumb ] end -->
+
+    <!-- [ Main Content ] start -->
+    <div class="row">
+      <!-- [ sample-page ] start -->
+      <div class="col-sm-12">
+        <div class="card">
+          <div class="card-body">
+            <div class="table-responsive">
+              <table class="table table-hover align-middle mb-0">
+
+                <thead>
+                    <tr>
+                        <th class="py-3">No.</th>
+                        <th class="py-3">Sub Category</th>
+                        <th class="py-3">Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                  <% subCategory.forEach((val, index)=>{ 
+                    const {id,productSubCategory} = val 
+                  %>
+
+                  <tr class="unread w-100">
+                    <td>
+                      <h6 class="text-muted"><%= index + 1 %></h6>
+                    </td>
+                    <td>
+                      <h6 class="text-muted"><%= productSubCategory %></h6>
+                    </td>
+                    <td
+                      ><a href="/deleteSubCategory/<%= id %>" class="badge me-2 bg-brand-color-2 text-white f-12">Delete</a
+                      ><a href="#!" class="badge me-2 bg-brand-color-1 text-white f-12">Edit</a></td
+                    >
+                  </tr>
+
+                  <% }) %>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- [ sample-page ] end -->
+    </div>
+    <!-- [ Main Content ] end -->
+  </div>
+</div>
+<!-- [ Main Content ] end -->
+
+<%- include('../partials/footer') %>

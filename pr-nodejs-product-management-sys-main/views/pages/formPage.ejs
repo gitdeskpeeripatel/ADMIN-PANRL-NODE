@@ -1,0 +1,159 @@
+<%- include('../partials/header') %>
+
+<!-- [ Main Content ] start -->
+<div class="pc-container">
+  <div class="pc-content">
+    <!-- [ breadcrumb ] start -->
+    <div class="page-header">
+      <div class="page-block">
+        <div class="row align-items-center">
+          <div class="col-md-12">
+            <div class="page-header-title">
+              <h5 class="mb-0">Add Product</h5>
+            </div>
+          </div>
+          <div class="col-md-12">
+            <ul class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="../dashboard/index.html">Home</a></li>
+              <li class="breadcrumb-item"><a href="javascript: void(0)">Other</a></li>
+              <li class="breadcrumb-item" aria-current="page">Form Page</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- [ breadcrumb ] end -->
+
+    <!-- [ Main Content ] start -->
+    <div class="row">
+      <!-- [ sample-page ] start -->
+      <div class="col-sm-12">
+        <div class="card">
+          <div class="card-body">
+            <form class="auth-form" enctype="multipart/form-data" method="post" action="">
+              <div class="position-relative my-5">
+                <div class="auth-bg">
+                  <span class="r"></span>
+                  <span class="r s"></span>
+                  <span class="r s"></span>
+                  <span class="r"></span>
+                </div>
+                <div class="text-center">
+                  <a href="#"><img src="../assets/images/logo-dark.svg" class="mb-5" alt="img" /></a>
+                </div>
+                <div class="row">
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="productName" class="form-label">Product Name</label>
+                      <input type="text" name="name" id="productName" class="form-control" placeholder="Product Name" />
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="price" class="form-label">Price</label>
+                      <input type="number" id="price" name="price" class="form-control" placeholder="Price" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group mb-3">
+                  <label for="description" class="form-label">Description</label>
+                  <textarea type="text" name="description" class="form-control" placeholder="Description"></textarea>
+                </div>
+                <div class="form-group mb-3">
+                  <label for="images" class="form-label">Product Images</label>
+                  <input type="file" name="images" multiple class="form-control" placeholder="Images" />
+                </div>
+
+                <div class="row">
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="stocks" class="form-label">Stocks</label>
+                      <input type="number" id="stocks" name="stock" class="form-control" placeholder="Stocks" />
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="brand" class="form-label">Brand</label>
+                      <input type="text" id="brand" name="brand" class="form-control" placeholder="Brand" />
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="expiryDate" class="form-label">Expiry date</label>
+                      <input
+                        type="date"
+                        id="expiryDate"
+                        name="expiryDate"
+                        class="form-control"
+                        placeholder="Expiry Date"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="manufacturer" class="form-label">Manufacturer</label>
+                      <input
+                        type="text"
+                        id="manufacturer"
+                        name="manufacturer"
+                        class="form-control"
+                        placeholder="Manufacturer"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="dimensions" class="form-label">Dimensions</label>
+                      <input
+                        type="text"
+                        id="dimensions"
+                        name="dimensions"
+                        class="form-control"
+                        placeholder="Dimensions"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="warranty" class="form-label">Warranty</label>
+                      <input type="text" id="warranty" name="warranty" class="form-control" placeholder="warranty" />
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group mb-3">
+                  <label for="shippingInfo" class="form-label">Shipping Info</label>
+                  <input
+                    type="text"
+                    id="shippingInfo"
+                    name="shippingInfo"
+                    class="form-control"
+                    placeholder="shippingInfo"
+                  />
+                </div>
+                <div class="form-group mb-3">
+                  <label for="technicalDetails" class="form-label">Technical Details</label>
+                  <input
+                    type="text"
+                    id="technicalDetails"
+                    name="technicalDetails"
+                    class="form-control"
+                    placeholder="technicalDetails"
+                  />
+                </div>
+                <div class="mt-4">
+                  <button type="submit" class="btn btn-primary shadow px-sm-4">Add Product</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <!-- [ sample-page ] end -->
+    </div>
+    <!-- [ Main Content ] end -->
+  </div>
+</div>
+<!-- [ Main Content ] end -->
+
+<%- include('../partials/footer') %>

@@ -1,0 +1,73 @@
+<%- include('../partials/header') %>
+
+<!-- [ Main Content ] start -->
+<div class="pc-container">
+  <div class="pc-content">
+    <!-- [ breadcrumb ] start -->
+    <div class="page-header">
+      <div class="page-block">
+        <div class="row align-items-center">
+          <div class="col-md-12">
+            <div class="page-header-title">
+              <h5 class="mb-0">Add Product</h5>
+            </div>
+          </div>
+          <div class="col-md-12">
+            <ul class="breadcrumb mb-0">
+              <li class="breadcrumb-item"><a href="../dashboard/index.html">Home</a></li>
+              <li class="breadcrumb-item"><a href="javascript: void(0)">Other</a></li>
+              <li class="breadcrumb-item" aria-current="page">Form Page</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- [ breadcrumb ] end -->
+
+    <!-- [ Main Content ] start -->
+    <div class="row">
+      <!-- [ sample-page ] start -->
+      <div class="col-sm-12">
+        <div class="card">
+          <div class="card-body">
+            <form class="auth-form" method="post" action="/addCategory">
+              <div class="position-relative my-5">
+                <div class="auth-bg">
+                  <span class="r"></span>
+                  <span class="r s"></span>
+                  <span class="r s"></span>
+                  <span class="r"></span>
+                </div>
+                <div class="text-center">
+                  <a href="#"><img src="../assets/images/logo-dark.svg" class="mb-5" alt="img" /></a>
+                </div>
+                <div class="row">
+                  <div class="col-lg-6">
+                    <div class="form-group mb-3">
+                      <label for="productCategory" class="form-label">Category</label>
+                      <input
+                        type="text"
+                        name="productCategory"
+                        id="productCategory"
+                        class="form-control"
+                        placeholder="Category Name"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-4">
+                  <button type="submit" class="btn btn-primary shadow px-sm-4">Add Category</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <!-- [ sample-page ] end -->
+    </div>
+    <!-- [ Main Content ] end -->
+  </div>
+</div>
+<!-- [ Main Content ] end -->
+
+<%- include('../partials/footer') %>
